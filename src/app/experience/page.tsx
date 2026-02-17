@@ -73,7 +73,7 @@ export default function ExperiencePage() {
                                 </div>
 
                                 <ul className="space-y-4 mb-8">
-                                    {description.map((item, i) => (
+                                    {(description as string[]).map((item: string, i: number) => (
                                         <li key={i} className="flex items-start gap-3 text-slate-600 dark:text-slate-300 text-base leading-relaxed">
                                             <span className="mt-1.5 min-w-[6px] h-[6px] rounded-full bg-slate-300 dark:bg-slate-600 group-hover:bg-primary transition-colors" />
                                             <span>{item}</span>

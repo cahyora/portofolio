@@ -1,4 +1,4 @@
-import { Experience } from "./experience";
+import { Experience } from "../experience";
 
 export const experienceTranslations: Record<string, { en: Partial<Experience>, id: Partial<Experience> }> = {
     "exp-rsup": {

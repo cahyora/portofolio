@@ -1,4 +1,4 @@
-import { Project } from "./projects";
+import { Project } from "../projects";
 
 export const projectTranslations: Record<string, { en: Partial<Project>, id: Partial<Project> }> = {
     "sistem-absensi-rs-v2": {
